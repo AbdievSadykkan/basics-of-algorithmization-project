@@ -1,0 +1,4 @@
+TEMPLATE: [TYPE] [AMOUNT] [CURRENCY] - [NOTE]
+INCOME 1200 USD - Monthly Web Dev Retainer
+EXPENSE 1500 KGS - Taxi to airport
+EXPENSE 45 EUR - Cloud server hosting

@@ -1,0 +1,10 @@
+=== PARSED TRANSACTIONS ===
+1. [INCOME]  | Amount: 1200.00 USD (104,400.00 KGS) | Note: Monthly Web Dev Retainer
+2. [EXPENSE] | Amount: 1500.00 KGS (  1,500.00 KGS) | Note: Taxi to airport
+3. [EXPENSE] | Amount:   45.00 EUR (  4,275.00 KGS) | Note: Cloud server hosting
+
+=== FINANCIAL SUMMARY (Base: KGS) ===
+Total Income:   104,400.00 KGS
+Total Outcome:    5,775.00 KGS
+Net Balance:   + 98,625.00 KGS
+Skipped/Flagged Entries: 0
