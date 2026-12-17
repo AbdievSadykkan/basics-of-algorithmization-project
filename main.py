@@ -303,4 +303,3 @@ if __name__ == "__main__":
     generate_report_and_save("tests/input_1.txt", "tests/output_1.txt")
     generate_report_and_save("tests/input_2_custom_template.txt", "tests/output_2_custom_template.txt")
     print("Отчёты успешно сгенерированы.")
-
